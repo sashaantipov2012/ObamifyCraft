@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "obamifycraft",
+  "version": "${version}",
+  "name": "ObamifyCraft",
+  "description": "Turns your Minecraft world into Obama in real time using the game's existing pixels.",
+  "authors": [
+    "Sasha"
+  ],
+  "license": "MIT",
+  "icon": "assets/obamifycraft/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.obamifycraft.ObamifyCraftClient"
+    ]
+  },
+  "mixins": [
+    {
+      "config": "obamifycraft.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
